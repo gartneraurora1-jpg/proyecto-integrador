@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+
+header{
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV */
+
+nav{
+    background-color: #222;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav li{
+    margin: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+/* SECCIONES */
+
+section{
+    padding: 40px;
+    text-align: center;
+}
+
+.inicio img{
+    width: 100%;
+    max-width: 800px;
+    margin-top: 20px;
+}
+
+/* PRODUCTOS FLEXBOX */
+
+.productos{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card{
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card img{
+    width: 100%;
+}
+
+/* RESEÑAS GRID */
+
+.reseñas{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.reseña{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* FORMULARIO */
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+input,
+textarea{
+    padding: 10px;
+}
+
+button{
+    padding: 10px;
+    background-color: #2575fc;
+    color: white;
+    border: none;
+}
+
+/* FOOTER */
+
+footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+    nav ul{
+        flex-direction: column;
+    }
+
+    .reseñas{
+        grid-template-columns: 1fr;
+    }
+
+}
